@@ -1,0 +1,92 @@
+/* Pretendard - 한글 프리미엄 웹폰트 (반드시 다른 import보다 먼저) */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors — 건축사 사무소 이수: 화이트 + 차콜 + Rust (Architect Minimal) */
+
+  /* Rust / Terracotta — Primary Accent (drafting/architectural warmth) */
+  --color-gold-50: #fdf5ee;
+  --color-gold-100: #f9e7d4;
+  --color-gold-200: #f0c39a;
+  --color-gold-300: #e29c63;
+  --color-gold-400: #d27a3a;
+  --color-gold-500: #b85c1f; /* Primary Accent — Rust */
+  --color-gold-600: #984915;
+  --color-gold-700: #7a3a12;
+  --color-gold-800: #612e10;
+  --color-gold-900: #4f250d;
+
+  /* Charcoal / Grayscale (true mono) */
+  --color-charcoal-50: #fafafa;
+  --color-charcoal-100: #f5f5f5;
+  --color-charcoal-200: #e5e5e5;
+  --color-charcoal-300: #d4d4d4;
+  --color-charcoal-400: #a3a3a3;
+  --color-charcoal-500: #737373;
+  --color-charcoal-600: #525252;
+  --color-charcoal-700: #404040;
+  --color-charcoal-800: #262626;
+  --color-charcoal-900: #171717;
+  --color-charcoal-950: #0a0a0a;
+
+  /* Backgrounds */
+  --color-cream: #ffffff;
+  --color-ivory: #fafafa;
+  --color-muted: #737373;
+
+  /* Typography */
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI",
+    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+
+  --spacing-section: 6rem;
+  --spacing-section-lg: 8rem;
+}
+
+:root {
+  --background: var(--color-cream);
+  --foreground: var(--color-charcoal-900);
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss03", "ss04";
+  letter-spacing: -0.01em;
+}
+
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-gold-500);
+  outline-offset: 2px;
+}
+
+.container-narrow {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-narrow {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
